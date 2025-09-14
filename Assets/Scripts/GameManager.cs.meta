@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3ab6590dd0928b44680ea6eb979037fe
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - activeCharacter: {instanceID: 0}
+  - audioController: {instanceID: 0}
+  - nextButton: {instanceID: 0}
+  - prevButton: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
